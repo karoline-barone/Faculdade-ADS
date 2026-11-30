@@ -49,6 +49,10 @@ Esta seção do repositório é dedicada aos estudos, projetos e resoluções de
 *   [exercicio34](./exercicio34) - **🔄 Conversão e Cast Numérico:** Captura duas cadeias textuais (uma contendo a representação de um número inteiro e outra um ponto flutuante), convertendo-as por meio de `atoi()` e `atof()` para realizar uma operação matemática de soma.
 *   [exercicio35](./exercicio35) - **📦 Serialização e Parse de Dados:** Simula a persistência e a leitura de dados agregados, utilizando `sprintf()` para empacotar informações de cadastro (Nome, Idade e Altura) em um buffer único e `sscanf()` para desestruturar e resgatar essas variáveis de forma independente.
 
+### 5. Desenvolvimento de Projeto
+Foi realizado um projeto para consolidar o aprendizado de funções, ponteiros, estruturas e manipulação de arquivos ao implementar um pequeno catálogo de jogos em C.
+
+*   [projeto-catalogo-jogos](./projeto-catalogo-jogos) – Catálogo de jogos (ponteiros, structs, arquivos).
 ---
 
 ## 🛠️ Tecnologias e Ferramentas Utilizadas
